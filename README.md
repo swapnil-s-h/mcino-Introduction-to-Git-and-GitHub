@@ -12,5 +12,6 @@ Input:
 Output
    simple interest = p*t*r
 ```
+sed -i 's/teh/the/g' README.md || true
 
 _© 2022 XYZ, Inc._
